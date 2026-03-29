@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.6">
+  <diagram name="ER Diagram" id="MaRa_eW1HncXiM6k6lcH">
+    <mxGraphModel dx="1042" dy="1731" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XuHymMdbLFAAjLG1W5No-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="USERS&#xa;----------------&#xa;id (PK)&#xa;username (UNIQUE)&#xa;password&#xa;kills" vertex="1">
+          <mxGeometry height="160" width="200" x="500" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="XuHymMdbLFAAjLG1W5No-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="GAME_RUNS&#xa;----------------&#xa;id (PK)&#xa;user_id (FK)&#xa;kills&#xa;date" vertex="1">
+          <mxGeometry height="160" width="200" x="500" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="XuHymMdbLFAAjLG1W5No-3" edge="1" parent="1" source="XuHymMdbLFAAjLG1W5No-1" style="endArrow=block;html=1;strokeWidth=2;" target="XuHymMdbLFAAjLG1W5No-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XuHymMdbLFAAjLG1W5No-4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;" value="1 : N" vertex="1">
+          <mxGeometry height="30" width="80" x="350" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="f22ZFoAIk9FIiktOgMku-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;" value="GAME&#xa;Python / Pygame&#xa;&#xa;- Login / Sign up&#xa;- Hra&#xa;- Kill count&#xa;- Ukládání výsledku po smrti" vertex="1">
+          <mxGeometry height="190" width="270" x="60" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="f22ZFoAIk9FIiktOgMku-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="SQLite DATABASE&#xa;&#xa;users&#xa;roles&#xa;user_roles&#xa;game_runs" vertex="1">
+          <mxGeometry height="230" width="270" x="465" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="f22ZFoAIk9FIiktOgMku-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="WEB&#xa;HTML / CSS / JS + Flask&#xa;&#xa;- Login&#xa;- Leaderboard&#xa;- Admin delete&#xa;- Zobrazení dat z DB" vertex="1">
+          <mxGeometry height="190" width="270" x="870" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="f22ZFoAIk9FIiktOgMku-4" edge="1" parent="1" source="f22ZFoAIk9FIiktOgMku-1" style="endArrow=block;html=1;strokeWidth=2;" target="f22ZFoAIk9FIiktOgMku-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f22ZFoAIk9FIiktOgMku-5" edge="1" parent="1" source="f22ZFoAIk9FIiktOgMku-2" style="endArrow=block;html=1;strokeWidth=2;" target="f22ZFoAIk9FIiktOgMku-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f22ZFoAIk9FIiktOgMku-6" edge="1" parent="1" source="f22ZFoAIk9FIiktOgMku-3" style="endArrow=block;html=1;strokeWidth=2;dashed=1;" target="f22ZFoAIk9FIiktOgMku-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f22ZFoAIk9FIiktOgMku-7" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=14;" value="ukládá data" vertex="1">
+          <mxGeometry height="30" width="120" x="165" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="f22ZFoAIk9FIiktOgMku-8" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=14;" value="čte leaderboard" vertex="1">
+          <mxGeometry height="30" width="130" x="480" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="f22ZFoAIk9FIiktOgMku-9" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=14;" value="login / admin delete" vertex="1">
+          <mxGeometry height="30" width="150" x="965" y="180" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
